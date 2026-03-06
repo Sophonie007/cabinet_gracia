@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cabinet Maître Gracia Noutais-Holo - Avocat plaidant à Cotonou</title>
+    <meta name="description" content="Cabinet Maître Gracia Noutais-Holo, avocat plaidant à Cotonou, Bénin. Défendre vos droits avec rigueur, intégrité et professionnalisme. Droit civil, pénal, affaires, famille.">
+    <meta name="keywords" content="Avocat à Cotonou, Cabinet d’avocat Bénin, Avocat plaidant Cotonou, Droit civil Cotonou, Droit pénal Cotonou, Droit des affaires Cotonou, Droit de la famille Cotonou, Conseil juridique Bénin">
+    <meta name="author" content="Cabinet Maître Gracia Noutais-Holo">
+
+    <!-- Preload Fonts -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" as="style">
+
+    <!-- TailwindCSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'blue-marine': '#0A1128',
+                        'gold-accent': '#CDA349',
+                        'light-beige': '#F5F5DC',
+                        'subtle-gray': '#F7F7F7',
+                    },
+                    fontFamily: {
+                        sans: ['Lexend', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body class="font-sans text-blue-marine antialiased bg-subtle-gray">
+    <header id="header-container" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <!-- Navbar will be injected here by components/navbar.js -->
+    </header>
+
+    <main>
+        <section id="hero-section" class="relative overflow-hidden bg-blue-marine text-white min-h-screen flex items-center justify-center pt-24 md:pt-0">
+            <!-- Hero content will be injected here by components/hero.js -->
+        </section>
+
+        <section id="about-section" class="py-16 md:py-24 bg-white">
+            <!-- About content will be injected here by components/about.js -->
+        </section>
+
+        <section id="services-section" class="py-16 md:py-24 bg-subtle-gray">
+            <!-- Services content will be injected here by components/services.js -->
+        </section>
+
+        <section id="testimonials-section" class="py-16 md:py-24 bg-white">
+            <!-- Testimonials content will be injected here by components/testimonials.js -->
+        </section>
+
+        <section id="contact-section" class="py-16 md:py-24 bg-subtle-gray">
+            <!-- Contact content will be injected here by components/contact.js -->
+        </section>
+    </main>
+
+    <footer id="footer-container" class="bg-blue-marine text-white py-12 md:py-16">
+        <!-- Footer content will be injected here by components/footer.js -->
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a id="whatsapp-float-btn" href="https://wa.me/22921302300" target="_blank" rel="noopener noreferrer"
+       class="fixed bottom-6 right-6 bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:scale-110 transition-transform duration-300 z-50 flex items-center justify-center">
+        <i data-lucide="message-circle" class="w-7 h-7"></i>
+    </a>
+
+    <!-- Main JavaScript Module -->
+    <script type="module" src="main.js"></script>
+</body>
+</html>
